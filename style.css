@@ -6,6 +6,7 @@ body{
     height: 100vh;
     background: linear-gradient(#010129, #220101);
     font-family: system-ui;
+    overflow: hidden;
 }
 section{
     background: url(stars1.png);
